@@ -1,0 +1,7 @@
+name: engineering-steward
+description: "Turns vague engineering work into agent-ready briefs, issues, and handoffs."
+config:
+  packages: {}
+  networking:
+    type: unrestricted
+  env: []
